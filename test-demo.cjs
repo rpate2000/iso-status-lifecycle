@@ -1,0 +1,16 @@
+const fs=require('node:fs'),vm=require('node:vm'),a=require('node:assert/strict');
+const n={};const el=()=>({children:[],append(v){this.children.push(v)},add(v){(this.options??=[]).push(v);this.value??=v.value},addEventListener(k,v){this[k]=v}});
+let out;global.Blob=class {constructor(parts){out=parts[0]}};global.URL={createObjectURL:()=>'',revokeObjectURL:()=>{}};global.setTimeout=()=>{};
+global.Option=class {constructor(text,value){Object.assign(this,{text,value})}};
+global.document={querySelector:s=>n[s]??=el(),createElement:s=>Object.assign(el(),{click(){}})};
+const js=fs.readFileSync('docs/index.html','utf8').match(/<script>([\s\S]*)<\/script>/)[1];
+vm.runInThisContext(fs.readFileSync('docs/data.js','utf8')+js);
+a.equal(current.n,1500000);a.equal(current.bad,162539);a.equal(controls.length,6);
+controls[0].value=0;controls[0].selectedIndex=1;controls[0].change();a.equal(current.n,375000);
+controls[1].value=0;controls[1].selectedIndex=1;controls[1].change();a.equal(current.n,31250);
+a.match(n['#change'].textContent,/375,000 → 31,250/);
+n['#csv'].onclick();a.equal(out.split('\n').slice(1).reduce((s,v)=>s+Number(v.split(',')[1]),0),current.n);
+controls[3].value=0;controls[3].selectedIndex=1;controls[3].change();a.equal(current.n,0);a.match(n['#change'].textContent,/No matching data/);
+controls.forEach(x=>{Object.defineProperty(x,'selectedIndex',{set(v){this.value=this.options[v].value}})});
+n['#reset'].onclick();a.equal(current.n,1500000);a.match(n['#track'].innerHTML,/histories/);
+console.log('Passed baseline, six controls, two independent filters, combined scope, CSV total, empty state, reset and chart text');
