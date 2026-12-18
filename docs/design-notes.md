@@ -1,7 +1,9 @@
 # Dashboard design notes
 
-This project-specific redesign uses the GitLab design direction from the [GetDesign catalog](https://getdesign.md/) as a reference. Vendor specification text is not redistributed here. Production styles are implemented in the dashboard CSS.
+Design direction: **GitLab**, using the verified [GetDesign catalog](https://getdesign.md/) reference and project-specific adaptations. Vendor specification text is not redistributed in this repository.
 
-The elapsed-time inspector, filters and CSV stay in place. An illustrative clean/held sequence guide now explains why a late event is held without implying a compliance verdict.
+A sequence dossier leads with scope and audited counts. The event replay lets you compare an illustrative clean sequence with a post-terminal status, with an opt-out via reduced motion. GSAP 3.14.2 powers the user-triggered stagger.
 
-The original analysis and synthetic data remain the source of truth. No added animation framework or runtime dependency is needed for this release.
+Research assumptions, source model and synthetic inputs are unchanged.
+
+The local `gsap.min.js` is GSAP 3.14.2 from the official npm distribution. Its original [license](https://gsap.com/standard-license/) header is retained.

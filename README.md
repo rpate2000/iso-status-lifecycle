@@ -34,6 +34,6 @@ Look: acid-paper surface, black-olive type, terracotta feedback, chronological i
 
 ## Dashboard redesign
 
-The elapsed-time inspector, filters and CSV stay in place. An illustrative clean/held sequence guide now explains why a late event is held without implying a compliance verdict.
+A sequence dossier leads with scope and audited counts. The event replay lets you compare an illustrative clean sequence with a post-terminal status, with an opt-out via reduced motion. GSAP 3.14.2 powers the user-triggered stagger.
 
-[Open the updated dashboard](https://rydham-ops-dec18.vercel.app/iso-status-lifecycle/) · [Design notes](docs/design-notes.md)
+[Open the redesigned dashboard](https://rydham-ops-dec18.vercel.app/iso-status-lifecycle/) · [Design notes](docs/design-notes.md)
