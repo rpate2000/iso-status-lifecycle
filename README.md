@@ -31,3 +31,9 @@ Open http://localhost:8000. Python uses the standard-library SQLite driver. The 
 | Dashboard and export | [docs/index.html](docs/index.html), [test-demo.cjs](test-demo.cjs): six independent scope filters, empty and reset states, count reconciliation |
 
 Look: acid-paper surface, black-olive type, terracotta feedback, chronological interval strip rather than charts with repeated KPI cards. Demo tests use Node with minimal DOM doubles; production browser QA is separate.
+
+## Dashboard redesign
+
+The elapsed-time inspector, filters and CSV stay in place. An illustrative clean/held sequence guide now explains why a late event is held without implying a compliance verdict.
+
+[Open the updated dashboard](https://rydham-ops-dec18.vercel.app/iso-status-lifecycle/) · [Design notes](docs/design-notes.md)
